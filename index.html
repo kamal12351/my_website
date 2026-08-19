@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Control Flow</h1>
+<h2>The switch Statement</h2>
+
+<p id="demo"></p>
+
+<script>
+const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"];
+
+let text = "";
+for (let i = 0; i < cars.length; i++) {
+  text += cars[i] + (i === cars.length-1  ? "" : " , ");
+  
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>
